@@ -3,8 +3,9 @@ Accounting
 
 Accounting activities includes
 
-1. Create various invoice types (Proforma, Final)
-2. Debit/credit notes
-3. Mark-to-Market
-4. Profit and Loss (P&L) tracking
-5. Hedge Accounting
+- Create various invoice types (Proforma, Final)
+- Debit/credit notes
+- Mark-to-Market
+- Booking various costs including secondary
+- Profit and Loss (P&L) tracking
+- Hedge Accounting
