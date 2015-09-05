@@ -4,7 +4,7 @@ Commodity Trading and Risk Management (CTRM) or Energy Trading and Risk Manageme
 
 Industries:
 
-1. Trading companies selling/buying commodities including Agriculture & Softs, Metals & Mining and Oil & Energy.
+1. Trading companies selling/buying commodities including Agriculture & Softs, Metals & Mining and Oil, Gas & Energy.
 2. Manufactures & value adders including Consumer Product Goods (CPG) companies having exposure to commodities pricing
 3. Bulk Handlers
 
