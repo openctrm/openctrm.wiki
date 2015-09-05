@@ -10,7 +10,7 @@ Industries:
 
 Modules:
 
-1. Planning
+1. [Planning](https://github.com/openctrm/openctrm/wiki/Planning)
 2. Trading
 3. Operations
 4. Accounting & Risk 
