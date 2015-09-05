@@ -7,3 +7,10 @@ Industries:
 1. Trading companies selling/buying commodities including Agriculture & Softs, Metals & Mining and Oil & Energy.
 2. Manufactures & value adders including Consumer Product Goods (CPG) companies having exposure to commodities pricing
 3. Bulk Handlers
+
+Modules:
+
+1. Planning
+2. Trading
+3. Operations
+4. Accounting & Risk 
